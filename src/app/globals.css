@@ -1,1 +1,24 @@
 @import "tailwindcss";
+
+@theme {
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system,
+    BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
+html {
+  background-color: #fdf6ec;
+}
+
+/* 크림색 → 살구색 배경. 스크롤해도 고정되도록 별도 레이어에 그립니다.
+   은은한 색 번짐은 유리 카드가 비칠 대상이 됩니다. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 12% 62%, rgb(255 186 140 / 0.45), transparent 42%),
+    radial-gradient(circle at 92% 38%, rgb(255 214 165 / 0.55), transparent 40%),
+    radial-gradient(circle at 70% 96%, rgb(248 170 150 / 0.35), transparent 45%),
+    linear-gradient(170deg, #fffaf1 0%, #fdeedd 50%, #fbdcc6 100%);
+}

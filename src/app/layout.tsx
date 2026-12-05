@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { profile } from "@/data/profile";
+import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -12,7 +13,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="ko">
-      <body className="bg-stone-100 text-stone-900 antialiased">{children}</body>
+      <body className="font-sans text-stone-800 antialiased">{children}</body>
     </html>
   );
 }

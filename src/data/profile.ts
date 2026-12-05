@@ -5,7 +5,10 @@ export type ProfileData = {
   image: string;
 };
 
+export type LinkIconName = "instagram" | "gmail" | "github";
+
 export type LinkItem = {
+  icon: LinkIconName;
   /** 클릭 수 집계에 사용할 고유 ID */
   id: string;
   title: string;
@@ -14,13 +17,27 @@ export type LinkItem = {
 
 export const profile: ProfileData = {
   name: "김재민",
-  bio: "진화하는 트렌드 세터",
-  image: "/profile.svg",
+  bio: "풀스택 개발자:요즘에는 AI 개발에 관심이 많아요",
+  image: "/profile.jpg",
 };
 
-// TODO: 아래 url은 보여 주기용 더미 값입니다. 실제 주소로 바꿔 주세요.
 export const links: LinkItem[] = [
-  { id: "github", title: "GitHub", url: "https://github.com/" },
-  { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com/" },
-  { id: "blog", title: "Blog", url: "https://example.com/" },
+  {
+    id: "instagram",
+    icon: "instagram",
+    title: "인스타그램",
+    url: "https://www.instagram.com/jaeminindae_yeah?gwpx=MW1oNDNwZHZiM3IxYw%3D%3D&utm_source=qr",
+  },
+  {
+    id: "email",
+    icon: "gmail",
+    title: "이메일",
+    url: "mailto:rlawoals531@gmail.com",
+  },
+  {
+    id: "github",
+    icon: "github",
+    title: "깃허브",
+    url: "https://github.com/rlawoals531-oss",
+  },
 ];
